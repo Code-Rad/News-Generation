@@ -1,0 +1,6 @@
+▲ Next.js 16.2.2
+- Local:         http://localhost:3001
+- Network:       http://192.168.29.172:3001
+✓ Ready in 125ms
+[script-generator] Initial Groq response: 149 words (target 140–162 for 60s)
+[script-generator] Final: 149 words, 59.6s, accuracy=99.3%, withinTolerance=true
